@@ -1,0 +1,13 @@
+Welcome to the Website-Designing wiki!
+Redesigning a website is generally even today considered to be one of the most challenging process, as it requires a lot of resources that can turn out to be really very risky. The idea of implementing the latest technology and the designing of trends is really very tempting.  And as a rule of thumb it is always considered to be the best of having an outdated, but a functional website when compared to a shiny new one that does not pay you with anything. So before going ahead and starting the redesigning of your website it is important that you understand and know the goal behind it. 
+
+**Why do you need the redesigning of the website?**
+
+Redesigning your website will help in giving you more number of sales and usability. In case your [Website Designing Dubai](https://www.bizlinkmarketing.ae/best-custom-website-designing-company-dubai) has not be updated since years, and you have been losing customers then let me tell you this is the best option for you.
+Structural business changes. If your website designing Dubai model has changed significantly, and your business is no longer reflecting your actual business then this is the right time for you to bring in some structural changes. 
+Branding. Now when it comes to the branding of a website studies have shown that 55% of the individuals are disappointed with the brand in general, especially due to the frustrating kind of an experience that they have had on their website. Fixing out bad user experience can help you in strengthen your own brand.
+Setting Benchmarks: If your main objective or goal is to gain success from your website, then let me tell you that you need to define the criteria beforehand. Once you have understood the purpose of redesigning your website, then you can go ahead and have objectives set for your business. Say for example if your main objective here is to achieve more number of sales, then you can have a sales funnel conversion rate or average revenue per customer. 
+In order to have benchmark set you will have to answer two major questions. 
+What is the current situation of your website when it comes to metrics that you measure through indicators?
+How is your website compared when it comes to your competitors?
+If you have analytics set with your website then I am sure that you will not have any sort of a difficulty to answer the first question. Have a metrics for the past one year and compare it with the current situation. In most of the redesigning cases you will actually have to conduct a usability test with quantitative metrics as a part of your benchmark.
